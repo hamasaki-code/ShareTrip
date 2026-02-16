@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136834586427",
+    "project_id": "sharetrip-2deed",
+    "storage_bucket": "sharetrip-2deed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136834586427:android:591a2e83bf96f43edf491e",
+        "android_client_info": {
+          "package_name": "com.example.sharetrip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAte4EazhECsvgOFP0piGcbq1hzgJUEJ5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
